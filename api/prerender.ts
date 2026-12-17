@@ -119,7 +119,7 @@ ${jsonLdScripts}`;
   const shell = stripDefaultSeo(loadSpaShell()).replace('</head>', `${head}\n</head>`);
   if (!/<div id=["']root["']>\s*<\/div>/.test(shell)) throw new Error('Vite HTML shell is missing an empty #root');
   return shell.replace(/<div id=["']root["']>\s*<\/div>/,
-    `<div id="root"><div data-rar-prerendered>${bodyHtml}</div></div>`);
+    `<div id="root"><div data-rar-prerendered>${bodyHtml}<footer><a href="https://www.vibecoderzz.com/">Website by Vibecoderzz</a></footer></div></div>`);
 }
 
 function renderSizeGuide(heads: SizeGuide, sizes: string[]): string {

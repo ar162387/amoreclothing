@@ -88,6 +88,9 @@ const Footer = () => {
               <Link to="#" className="text-xs font-light opacity-60 hover:opacity-100 transition-opacity">
                 Terms of Service
               </Link>
+              <a href="https://www.vibecoderzz.com/" className="text-xs font-light opacity-60 hover:opacity-100 transition-opacity">
+                Website by Vibecoderzz
+              </a>
             </div>
           </div>
         </div>
